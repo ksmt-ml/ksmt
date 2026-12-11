@@ -25,8 +25,8 @@ interface KSolverProfilerFactory {
 /**
  * Contract for a transparent [KSolver] decorator that observes one solver session.
  *
- * KSMT currently defines this boundary but does not provide an implementation. A future
- * implementation must preserve delegate behavior, retain asserted expressions and assumptions,
+ * [KRecordingSolverProfiler] implements this contract. Implementations must preserve
+ * delegate behavior, retain asserted expressions and assumptions,
  * report calls in execution order, and never turn a successful delegate call into a failure
  * because recording or snapshot construction failed.
  */
